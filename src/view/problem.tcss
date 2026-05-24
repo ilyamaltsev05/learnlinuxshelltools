@@ -1,0 +1,33 @@
+Screen {
+    background: black;
+    layers: base overlay;
+}
+
+#bottom-bar {
+    dock: bottom;
+    width: 100%;
+    height: 3;
+    background: black;
+    border-top: solid white;
+    align: center middle;
+}
+
+#bottom-bar Button {
+    width: 1fr;
+    height: 1 !important;
+    text-align: center;
+    content-align: left middle;
+    padding: 0 0;
+    border: none;
+    margin: 0;
+    color: white;
+    background: black;
+    &:hover {
+        background: white;
+        color: black;
+    }
+    &:focus {
+        background: black;
+        color: white;
+    }
+}
